@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio - Anupam Rout</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-gray-300 font-sans min-h-screen flex justify-center p-6">
+  <section class="max-w-4xl w-full space-y-6">
+    <!-- Header -->
+    <header class="flex flex-col md:flex-row items-center md:items-stretch gap-8">
+      <div class="shrink-0 rounded-3xl overflow-hidden bg-neutral-900 w-40 h-40 md:w-44" style="box-shadow: 0 0 12px 4px #222;">
+        <img 
+          src="assets/profile.png" 
+          alt="Anupam Rout Portfolio Avatar" 
+          class="w-full h-full object-cover" />
+      </div>
+      <div class="flex-1 space-y-5">
+        <blockquote class="bg-neutral-900 rounded-3xl p-6 leading-relaxed italic font-medium text-gray-200" style="box-shadow: 0 0 20px 4px #222;">
+          Hi, I’m <b>Anupam Rout</b>, an MCA student and aspiring software developer passionate about full-stack development, problem solving, and creating impactful applications. I have hands-on experience in Java, C, DSA, DBMS, SQL, Web Development, and AIML basics.
+        </blockquote>
+        <div class="bg-neutral-900 rounded-3xl p-4 flex flex-wrap items-center gap-3" style="box-shadow: 0 0 12px 3px #222;">
+          <span class="font-semibold select-none mr-4">Interests</span>
+          <button class="flex items-center text-gray-400 bg-gray-950 hover:bg-gray-800 hover:text-white rounded-lg px-3 py-1 text-sm gap-1">💻 Coding</button>
+          <button class="flex items-center text-gray-400 bg-gray-950 hover:bg-gray-800 hover:text-white rounded-lg px-3 py-1 text-sm gap-1">🌐 Web Dev</button>
+          <button class="flex items-center text-gray-400 bg-gray-950 hover:bg-gray-800 hover:text-white rounded-lg px-3 py-1 text-sm gap-1">📚 Learning</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Experience Section -->
+    <div class="grid md:grid-cols-2 gap-6">
+      <article class="bg-neutral-900 p-6 rounded-3xl space-y-3" style="box-shadow: 0 0 20px 3px #222;">
+        <header class="flex items-center justify-between">
+          <div>
+            <h2 class="text-xl font-semibold text-white">Internpe</h2>
+            <p class="text-gray-400 text-sm">Internship - UI/UX & Fullstack</p>
+          </div>
+          <time class="text-gray-500 text-xs bg-gray-800 rounded-md px-2 py-1">2023</time>
+        </header>
+        <ul class="list-disc list-inside text-gray-400 space-y-1 text-sm">
+          <li>Worked on UI/UX design and fullstack mini-projects.</li>
+          <li>Collaborated in a professional development environment.</li>
+          <li>Built responsive and user-friendly designs.</li>
+        </ul>
+      </article>
+      <article class="bg-neutral-900 p-6 rounded-3xl space-y-3" style="box-shadow: 0 0 20px 3px #222;">
+        <header class="flex items-center justify-between">
+          <div>
+            <h2 class="text-xl font-semibold text-white">Freelance Projects</h2>
+            <p class="text-gray-400 text-sm">Web & Application Development</p>
+          </div>
+          <time class="text-gray-500 text-xs bg-gray-800 rounded-md px-2 py-1">2022 - Present</time>
+        </header>
+        <ul class="list-disc list-inside text-gray-400 space-y-1 text-sm">
+          <li>Developed portfolio & e-commerce websites.</li>
+          <li>Created academic projects and mini-games.</li>
+          <li>Strengthened frontend & backend skills.</li>
+        </ul>
+      </article>
+    </div>
+
+    <!-- Skills Section -->
+    <section class="bg-neutral-900 rounded-3xl p-6" style="box-shadow: 0 0 20px 3px #222;">
+      <h3 class="text-xl font-semibold text-white mb-4">Languages & Skills</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 text-gray-400 text-sm">
+        <div>
+          <h4 class="font-semibold text-gray-300 mb-2">💻 Programming</h4>
+          <ul class="list-disc list-inside space-y-1">
+            <li>Java</li>
+            <li>C</li>
+            <li>Data Structures & Algorithms</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-gray-300 mb-2">🌐 Web Development</h4>
+          <ul class="list-disc list-inside space-y-1">
+            <li>HTML, CSS, JavaScript</li>
+            <li>Fullstack Development</li>
+            <li>UI/UX Design</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-gray-300 mb-2">📊 Databases & Others</h4>
+          <ul class="list-disc list-inside space-y-1">
+            <li>SQL, DBMS</li>
+            <li>Operating Systems</li>
+            <li>Computer Networks</li>
+            <li>AIML Basics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <div class="grid md:grid-cols-2 gap-6">
+      <article class="bg-neutral-900 p-6 rounded-3xl space-y-3" style="box-shadow: 0 0 20px 3px #222;">
+        <header class="flex items-center justify-between">
+          <div>
+            <h2 class="text-xl font-semibold text-white">Graduation</h2>
+            <p class="text-gray-400 text-sm">B.Sc. Computer Science<br/>Nabapravat Academy for Management Education</p>
+          </div>
+          <time class="text-gray-500 text-xs bg-gray-800 rounded-md px-2 py-1">2021 - 2024</time>
+        </header>
+      </article>
+      <article class="bg-neutral-900 p-6 rounded-3xl space-y-3" style="box-shadow: 0 0 20px 3px #222;">
+        <header class="flex items-center justify-between">
+          <div>
+            <h2 class="text-xl font-semibold text-white">Post-Graduation</h2>
+            <p class="text-gray-400 text-sm">MCA<br/>Trident Academy of Technology</p>
+          </div>
+          <time class="text-gray-500 text-xs bg-gray-800 rounded-md px-2 py-1">2024 - 2026</time>
+        </header>
+      </article>
+    </div>
+
+    <!-- Projects Section -->
+    <section class="bg-neutral-900 rounded-3xl p-6" style="box-shadow: 0 0 20px 3px #222;">
+      <h3 class="text-xl font-semibold text-white mb-4">Projects</h3>
+      <ul class="list-disc list-inside text-gray-400 space-y-2 text-sm">
+        <li><b>Online Book Store Website:</b> HTML, CSS, JS, PHP, MySQL (Login, Catalog, Order Management)</li>
+        <li><b>Portfolio Website:</b> Personal portfolio showcasing projects and skills</li>
+        <li><b>E-commerce Clones:</b> Amazon/Flipkart clone websites</li>
+        <li><b>Mini-Projects & Games:</b> Fun and academic mini apps</li>
+      </ul>
+    </section>
+
+    <!-- Portfolio Links -->
+    <section class="bg-neutral-900 rounded-3xl p-4 flex flex-wrap items-center gap-3" style="box-shadow: 0 0 16px 3px #222;">
+      <h3 class="font-semibold select-none">Find me on</h3>
+      <nav class="flex flex-wrap gap-3 ml-auto">
+        <a href="https://www.linkedin.com/in/anupam-rout-075072260/" target="_blank" class="px-3 py-1 rounded-lg bg-gray-800 hover:bg-gray-700 text-gray-400 hover:text-white">LinkedIn</a>
+        <a href="https://github.com/AnupamRout" target="_blank" class="px-3 py-1 rounded-lg bg-gray-800 hover:bg-gray-700 text-gray-400 hover:text-white">GitHub</a>
+        <a href="https://mellow-nougat-a4e8bf.netlify.app" target="_blank" class="px-3 py-1 rounded-lg bg-gray-800 hover:bg-gray-700 text-gray-400 hover:text-white">Portfolio Site</a>
+        <a href="https://www.instagram.com/anupam_rout_/" target="_blank" class="px-3 py-1 rounded-lg bg-gray-800 hover:bg-gray-700 text-gray-400 hover:text-white">Instagram</a>
+      </nav>
+    </section>
+
+    <!-- Details Section -->
+    <section class="bg-neutral-900 rounded-3xl p-4 flex flex-wrap items-center gap-3" style="box-shadow: 0 0 16px 3px #222;">
+      <h3 class="font-semibold select-none">Details</h3>
+      <div class="flex items-center gap-3 ml-auto flex-wrap">
+        <span class="bg-gray-800 rounded-lg px-3 py-2 text-gray-400">📧 anupamrout846@gmail.com</span>
+        <span class="bg-gray-800 rounded-lg px-3 py-2 text-gray-400">📞 6372537767</span>
+        <span class="bg-gray-800 rounded-lg px-3 py-2 text-gray-400">📍 Cuttack, Odisha, India</span>
+      </div>
+    </section>
+  </section>
+</body>
+</html>
